@@ -1,0 +1,96 @@
+{
+  "kenya_maize": {
+    "source_meta": {
+      "positive_unique": 264,
+      "other_crop_unique": 533,
+      "non_crop_unique": 3146,
+      "duplication_multiplier": 6
+    },
+    "test_files": [
+      "Kenya_maize_2020_0_0.h5",
+      "Kenya_maize_2020_1_0.h5"
+    ],
+    "source_datasets": {
+      "kenya-non-crop": 2590,
+      "tanzania": 2052,
+      "uganda": 737,
+      "kenya": 693,
+      "tanzania-ceo": 335,
+      "geowiki-landcover-2017": 175,
+      "ethiopia": 26
+    },
+    "source_export_years": {
+      "2017": 175,
+      "2018": 737,
+      "2019": 2435,
+      "2020": 3235,
+      "2021": 26
+    },
+    "target_files_counts": [
+      [
+        "Kenya_maize_2020_0_0.h5",
+        538
+      ],
+      [
+        "Kenya_maize_2020_1_0.h5",
+        360
+      ]
+    ]
+  },
+  "brazil_coffee": {
+    "source_meta": {
+      "positive_unique": 30,
+      "other_crop_unique": 1359,
+      "non_crop_unique": 1507,
+      "duplication_multiplier": 2
+    },
+    "test_files": [
+      "Brazil_coffee_2020_0_0.h5",
+      "Brazil_coffee_2021_0_0.h5"
+    ],
+    "source_datasets": {
+      "jecam": 2523,
+      "lem-brazil": 909,
+      "geowiki-landcover-2017": 787,
+      "brazil-non-crop": 36
+    },
+    "source_export_years": {
+      "2017": 787,
+      "2018": 2523,
+      "2020": 534,
+      "2021": 411
+    },
+    "target_files_counts": [
+      [
+        "Brazil_coffee_2020_0_0.h5",
+        306684
+      ],
+      [
+        "Brazil_coffee_2021_0_0.h5",
+        230770
+      ]
+    ]
+  },
+  "togo_crop": {
+    "source_meta": {
+      "duplication_multiplier": 1
+    },
+    "test_files": [
+      "togo-eval.h5"
+    ],
+    "source_datasets": {
+      "togo": 939,
+      "geowiki-landcover-2017": 55
+    },
+    "source_export_years": {
+      "2017": 55,
+      "2020": 939
+    },
+    "target_files_counts": [
+      [
+        "togo-eval.h5",
+        306
+      ]
+    ]
+  }
+}

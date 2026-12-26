@@ -1,0 +1,29 @@
+{
+  "dataset": "CropHarvest",
+  "zenodo_record": 10251170,
+  "version": "v14",
+  "record_url": "https://zenodo.org/records/10251170",
+  "github_url": "https://github.com/nasaharvest/cropharvest",
+  "licence": "CC BY-SA 4.0",
+  "files": [
+    {
+      "file": "features.tar.gz",
+      "bytes": 82479907,
+      "sha256": "f88d688bac805e1c7ae8bd518ed6d14528b3811f46c47a8f95ec0669ce772a68",
+      "url": "https://zenodo.org/api/records/10251170/files/features.tar.gz/content"
+    },
+    {
+      "file": "labels.geojson",
+      "bytes": 85689847,
+      "sha256": "57e71cf88c6ed2069748ad8f5fcd29bdaf82b8279f560b275164f80e2093157f",
+      "url": "https://zenodo.org/api/records/10251170/files/labels.geojson/content"
+    },
+    {
+      "file": "test_features.tar.gz",
+      "bytes": 786061051,
+      "sha256": "47d2e63920f373ad6ba6eefc1e7390a475c750873e614501ac56ecb5c425c6dd",
+      "url": "https://zenodo.org/api/records/10251170/files/test_features.tar.gz/content"
+    }
+  ],
+  "not_downloaded": "eo_data.tar.gz raw archive, 26.7 GB in Zenodo v14 listing"
+}

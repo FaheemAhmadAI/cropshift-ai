@@ -1,0 +1,13 @@
+task,split,n,positives,negatives,positive_rate,timesteps,channels,flattened_features,missing_values,infinite_values,unique_source_rows
+kenya_maize,source_train,6608,264,6344,0.039951573849878935,12,18,216,0,0,3943.0
+kenya_maize,official_test_all,898,575,323,0.6403118040089086,12,18,216,0,0,
+kenya_maize,adaptation_pool,360,284,76,0.7888888888888889,12,18,216,0,0,
+kenya_maize,spatial_eval,538,291,247,0.5408921933085502,12,18,216,0,0,
+brazil_coffee,source_train,4255,30,4225,0.007050528789659225,12,18,216,0,0,2896.0
+brazil_coffee,official_test_all,537454,174026,363428,0.3237970133257916,12,18,216,0,0,
+brazil_coffee,adaptation_pool,270632,91280,179352,0.337284578320376,12,18,216,0,0,
+brazil_coffee,spatial_eval,266822,82746,184076,0.3101168569308378,12,18,216,0,0,
+togo_crop,source_train,994,574,420,0.5774647887323944,12,18,216,0,0,994.0
+togo_crop,official_test_all,306,106,200,0.3464052287581699,12,18,216,0,0,
+togo_crop,adaptation_pool,153,57,96,0.37254901960784315,12,18,216,0,0,
+togo_crop,spatial_eval,153,49,104,0.3202614379084967,12,18,216,0,0,
